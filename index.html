@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.titre.accueil">Nick TCHUENKAM | Data, projets et transformation digitale</title>
+  <meta name="description" content="Portfolio de Nick TCHUENKAM : analyse de données, gestion de projets et transformation digitale." data-i18n-attr="content:meta.desc.accueil">
+  <meta name="theme-color" content="#3B2A20">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script> <!-- Traductions : doit être chargé avant main.js -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/favicon.svg" width="36" height="36" alt="">
+        <span>Nick TCHUENKAM</span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a class="nav__lien" href="projets.html" data-i18n="nav.projets">Projets</a></li>
+          <li><a class="nav__lien" href="#methode" data-i18n="nav.methode">Ma méthode</a></li>
+          <li><a class="nav__lien" href="#apropos" data-i18n="nav.apropos">À propos</a></li>
+          <li><a class="nav__lien" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__outils">
+        <div class="lang" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:lang.label">
+          <button class="lang__btn" type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <a class="btn btn--accent header__cta" href="#contact" data-i18n="nav.cta">Travaillons ensemble !</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu" data-i18n-attr="aria-label:nav.ouvrir">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+            <path class="burger__ouvrir" d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path class="burger__fermer" d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="titre-hero">
+      <div class="container hero__grille">
+        <div class="hero__texte">
+          <h1 id="titre-hero" data-i18n-html="hero.titre">Des données aux décisions.<br>Des projets aux résultats.</h1>
+          <p class="hero__chapeau" data-i18n="hero.texte">J'aide les organisations à transformer leurs données en insights exploitables et à piloter des projets complexes avec rigueur et précision.</p>
+          <div class="btn-groupe">
+            <a class="btn btn--accent" href="projets.html" data-i18n="hero.btn1">Voir mes projets</a>
+            <a class="btn btn--clair" href="#contact" data-i18n="hero.btn2">Travaillons ensemble</a>
+          </div>
+        </div>
+        <!-- Image à remplacer : assets/images/hero-dashboard.png -->
+        <figure class="hero__visuel">
+          <img src="assets/images/hero-dashboard.png" width="1728" height="910" alt="Nick TCHUENKAM devant six écrans affichant des tableaux de bord de données" data-i18n-attr="alt:hero.alt">
+        </figure>
+      </div>
+    </section>
+
+    <!-- BANDEAU THÈMES -->
+    <div class="bandeau">
+      <ul class="container bandeau__liste">
+        <li>Data Analytics</li>
+        <li>Business Intelligence</li>
+        <li>Project Management</li>
+        <li>Digital Transformation</li>
+        <li>Monitoring &amp; Evaluation</li>
+      </ul>
+    </div>
+
+    <!-- CHIFFRES -->
+    <section class="chiffres" aria-labelledby="titre-chiffres">
+      <div class="container">
+        <h2 class="sr-only" id="titre-chiffres" data-i18n="chiffres.titre">Quelques repères de mon parcours</h2>
+        <dl class="chiffres__grille">
+          <div class="chiffre" data-reveal style="--delai:0.0s"><dt data-i18n="chiffres.1.v">10+</dt><dd data-i18n="chiffres.1.t">tableaux de bord Power BI conçus pour le pilotage décisionnel</dd></div>
+          <div class="chiffre" data-reveal style="--delai:0.1s"><dt data-i18n="chiffres.2.v">5+</dt><dd data-i18n="chiffres.2.t">projets pilotés end to end</dd></div>
+          <div class="chiffre" data-reveal style="--delai:0.2s"><dt data-i18n="chiffres.3.v">20+</dt><dd data-i18n="chiffres.3.t">plans d'analyses statistiques élaborés</dd></div>
+          <div class="chiffre" data-reveal style="--delai:0.3s"><dt data-i18n="chiffres.4.v">1er</dt><dd data-i18n="chiffres.4.t">prix national à l'Orange Summer Challenge 2024</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="titre-services">
+      <div class="container">
+        <h2 class="section__titre" data-reveal id="titre-services" data-i18n="services.titre">Ce que je peux faire pour votre organisation</h2>
+        <div class="grille-3">
+          <article class="carte carte--service" data-reveal style="--delai:0.0s">
+            <img class="carte__icone" src="assets/icons/icon-data.svg" width="64" height="64" alt="" loading="lazy">
+            <h3 data-i18n="services.1.t">Data &amp; Business Intelligence</h3>
+            <p data-i18n="services.1.d">Conception de dashboards interactifs, visualisation de données complexes et reporting automatisé pour faciliter la prise de décision stratégique.</p>
+          </article>
+          <article class="carte carte--service" data-reveal style="--delai:0.1s">
+            <img class="carte__icone" src="assets/icons/icon-project.svg" width="64" height="64" alt="" loading="lazy">
+            <h3 data-i18n="services.2.t">Gestion de projets &amp; performance</h3>
+            <p data-i18n="services.2.d">Planification rigoureuse, définition et suivi de KPIs, et mise en place de systèmes de Monitoring &amp; Evaluation pour garantir le succès des initiatives.</p>
+          </article>
+          <article class="carte carte--service" data-reveal style="--delai:0.2s">
+            <img class="carte__icone" src="assets/icons/icon-transform.svg" width="64" height="64" alt="" loading="lazy">
+            <h3 data-i18n="services.3.t">Transformation digitale</h3>
+            <p data-i18n="services.3.d">Analyse des processus métiers, optimisation des workflows et accompagnement au changement pour des transitions numériques fluides.</p>
+          </article>
+        </div>
+
+        <h3 class="outils__titre" data-i18n="outils.titre">Mes outils au quotidien</h3>
+        <ul class="outils" data-reveal>
+          <li>Power BI</li><li>SQL</li><li>Python</li><li data-i18n="outils.excel">Excel avancé</li>
+          <li>STATA</li><li>Machine Learning</li><li>BPMN / Visio</li><li>Oracle ERP</li>
+          <li>MS Project</li><li>Scrum</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section section--alt" id="projets" aria-labelledby="titre-projets">
+      <div class="container">
+        <div class="projets__entete">
+          <h2 id="titre-projets" data-i18n="projets.titre">Des projets qui démontrent mes compétences</h2>
+          <a class="btn btn--plein" href="projets.html" data-i18n="projets.btn">Voir toutes les études de cas</a>
+        </div>
+        <div class="grille-2">
+          <!-- Images à remplacer : assets/images/project-*.png|jpg -->
+          <article class="projet-carte" data-reveal style="--delai:0.0s">
+            <a class="projet-carte__image cadre cadre--banniere" href="projets.html#rram" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/project-rram.png" width="800" height="600" alt="" loading="lazy">
+            </a>
+            <div class="projet-carte__corps">
+              <ul class="tags"><li class="tag">Data Analytics</li><li class="tag tag--statut" data-i18n="tag.encours">En cours</li></ul>
+              <h3><a href="projets.html#rram">RRAM / SSATP Pillar 4</a></h3>
+              <p class="role" data-i18n="role.rram">Rôle : Data Specialist</p>
+              <p data-i18n="carte.rram">Projet panafricain de renforcement de la gestion et de la résilience des infrastructures routières.</p>
+            </div>
+          </article>
+          <article class="projet-carte" data-reveal style="--delai:0.1s">
+            <a class="projet-carte__image cadre" href="projets.html#leevlong" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/project-leevlong.jpg" width="800" height="600" alt="" loading="lazy">
+            </a>
+            <div class="projet-carte__corps">
+              <ul class="tags"><li class="tag">HealthTech</li><li class="tag tag--statut" data-i18n="tag.valide">Validé</li></ul>
+              <h3><a href="projets.html#leevlong">LeevLong</a></h3>
+              <p class="role" data-i18n="role.leevlong">Rôle : Data Scientist</p>
+              <p data-i18n="carte.leevlong">Solution HealthTech dédiée au suivi des maladies cardiovasculaires par la donnée et l'IA.</p>
+            </div>
+          </article>
+          <article class="projet-carte" data-reveal style="--delai:0.2s">
+            <a class="projet-carte__image cadre cadre--banque" href="projets.html#bank-loan" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/project-bank-loan.png" width="800" height="600" alt="" loading="lazy">
+            </a>
+            <div class="projet-carte__corps">
+              <ul class="tags"><li class="tag">Business Intelligence</li></ul>
+              <h3><a href="projets.html#bank-loan">Bank Loan Analysis</a></h3>
+              <p class="role" data-i18n="role.bank">Rôle : BI Developer</p>
+              <p data-i18n="carte.bank">Analyse des données de crédit pour améliorer l'évaluation du risque et la décision d'octroi de prêts.</p>
+            </div>
+          </article>
+          <article class="projet-carte" data-reveal style="--delai:0.3s">
+            <a class="projet-carte__image cadre" href="projets.html#u-nick-agro" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/project-u-nick-agro.jpg" width="800" height="600" alt="" loading="lazy">
+            </a>
+            <div class="projet-carte__corps">
+              <ul class="tags"><li class="tag">Monitoring &amp; Evaluation</li></ul>
+              <h3><a href="projets.html#u-nick-agro">U-Nick Agro</a></h3>
+              <p class="role" data-i18n="role.agro">Rôle : Project Analyst</p>
+              <p data-i18n="carte.agro">Étude de faisabilité et business plan d'une serre intelligente à Douala.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTHODE -->
+    <section class="section section--sombre" id="methode" aria-labelledby="titre-methode">
+      <div class="container">
+        <h2 class="section__titre" data-reveal id="titre-methode" data-i18n="methode.titre">Ma façon de transformer un problème en solution</h2>
+        <ol class="etapes" data-reveal>
+          <li><strong data-i18n="methode.1.t">Comprendre</strong><span data-i18n="methode.1.d">Analyse des besoins et du contexte.</span></li>
+          <li><strong data-i18n="methode.2.t">Analyser</strong><span data-i18n="methode.2.d">Exploration des données et identification des leviers.</span></li>
+          <li><strong data-i18n="methode.3.t">Concevoir</strong><span data-i18n="methode.3.d">Architecture de la solution et plan d'action.</span></li>
+          <li><strong data-i18n="methode.4.t">Mettre en œuvre</strong><span data-i18n="methode.4.d">Développement et déploiement rigoureux.</span></li>
+          <li><strong data-i18n="methode.5.t">Mesurer</strong><span data-i18n="methode.5.d">Suivi des KPI et ajustements continus.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section" id="apropos" aria-labelledby="titre-apropos">
+      <div class="container">
+        <div class="apropos" data-reveal>
+          <!-- Image à remplacer : assets/images/portrait-nick.jpg -->
+          <figure class="apropos__portrait">
+            <img src="assets/images/portrait-nick.png" width="1234" height="1577" alt="Portrait de Nick TCHUENKAM en costume" data-i18n-attr="alt:apropos.alt" loading="lazy">
+          </figure>
+          <div class="apropos__texte">
+            <h2 id="titre-apropos" data-i18n="apropos.titre">Un pont entre la technique et la stratégie</h2>
+            <p data-i18n="apropos.p1">Je suis Nick TCHUENKAM, un professionnel bilingue et multidisciplinaire, spécialisé dans la traduction d'objectifs commerciaux complexes en architectures de données robustes, avec des analyses de gestion de projet claires.</p>
+            <p data-i18n="apropos.p2">Mon approche relie données, performance, gestion de projet et transformation digitale afin de rendre l'information exploitable et les décisions plus structurées.</p>
+            <p class="apropos__formation" data-i18n="apropos.formation">Master en Gestion, Analyse et Évaluation des Projets, ESSEC, Université de Douala</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq" aria-labelledby="titre-faq">
+      <div class="container container--etroit faq">
+        <h2 class="section__titre" data-reveal id="titre-faq" data-i18n="faq.titre">Questions fréquentes</h2>
+        <details>
+          <summary data-i18n="faq.1.q">Quels types de projets gérez-vous principalement ?</summary>
+          <p data-i18n="faq.1.r">Des projets de data analytics, de business intelligence, de suivi-évaluation et de transformation digitale, dans des secteurs variés (infrastructures, santé, finance, agriculture, etc.).</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.2.q">Travaillez-vous avec des équipes existantes ?</summary>
+          <p data-i18n="faq.2.r">Oui. Je m'intègre facilement à vos équipes multidisciplinaires. Nous travaillons en synergie, en alignant les indicateurs sur les objectifs stratégiques.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.3.q">Quel est le délai typique pour démarrer une mission ?</summary>
+          <p data-i18n="faq.3.r">Il n'y a pas de délai fixe : la durée dépend du projet. Nous la définissons ensemble, avec vous, après un échange de cadrage.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="titre-contact">
+      <div class="container contact" data-reveal>
+        <div class="contact__intro">
+          <h2 id="titre-contact" data-i18n="contact.titre">Vous avez un projet ?</h2>
+          <p data-i18n="contact.intro">Décrivez votre besoin en quelques lignes. Je vous réponds rapidement.</p>
+          <ul class="contact__liens">
+            <li><a href="mailto:nicktchuenkam@gmail.com">nicktchuenkam@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/nick-tchuenkam-a3359920b" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="formulaire" id="form-contact" novalidate>
+          <div class="formulaire__rangee">
+            <div class="champ">
+              <label for="nom" data-i18n="form.nom">Nom *</label>
+              <input type="text" id="nom" name="nom" autocomplete="name" required aria-describedby="erreur-nom">
+              <p class="champ__erreur" id="erreur-nom" aria-live="polite"></p>
+            </div>
+            <div class="champ">
+              <label for="email" data-i18n="form.email">Email *</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="erreur-email">
+              <p class="champ__erreur" id="erreur-email" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="champ">
+            <label for="organisation" data-i18n="form.org">Organisation</label>
+            <input type="text" id="organisation" name="organisation" autocomplete="organization">
+          </div>
+          <div class="champ">
+            <label for="sujet" data-i18n="form.sujet">Sujet *</label>
+            <input type="text" id="sujet" name="sujet" required aria-describedby="erreur-sujet">
+            <p class="champ__erreur" id="erreur-sujet" aria-live="polite"></p>
+          </div>
+          <div class="champ">
+            <label for="message" data-i18n="form.message">Message * (20 caractères minimum)</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="erreur-message"></textarea>
+            <p class="champ__erreur" id="erreur-message" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--accent formulaire__bouton" type="submit" data-i18n="form.envoyer">Démarrer une conversation</button>
+          <p class="formulaire__retour" id="retour-formulaire" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grille">
+      <div>
+        <p><strong>Nick TCHUENKAM</strong></p>
+        <p>© <span id="annee">2026</span> Nick TCHUENKAM. <span data-i18n="footer.droits">Tous droits réservés.</span></p>
+      </div>
+      <nav aria-label="Navigation du pied de page" data-i18n-attr="aria-label:footer.nav">
+        <ul>
+          <li><a href="#apropos" data-i18n="nav.apropos">À propos</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="projets.html" data-i18n="nav.projets">Projets</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/nick-tchuenkam-a3359920b" target="_blank" rel="noopener noreferrer" data-i18n="footer.linkedin">Profil LinkedIn</a></li>
+        <li><a href="mailto:nicktchuenkam@gmail.com" data-i18n="footer.email">Envoyer un email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.titre.projets">Études de cas | Nick TCHUENKAM</title>
+  <meta name="description" content="Études de cas de Nick TCHUENKAM : RRAM / SSATP, LeevLong, Bank Loan Analysis et U-Nick Agro." data-i18n-attr="content:meta.desc.projets">
+  <meta name="theme-color" content="#3B2A20">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/favicon.svg" width="36" height="36" alt="">
+        <span>Nick TCHUENKAM</span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html#apropos" data-i18n="nav.apropos">À propos</a></li>
+          <li><a class="nav__lien" href="index.html#services" data-i18n="nav.services">Services</a></li>
+          <li><a class="nav__lien" href="projets.html" aria-current="page" data-i18n="nav.projets">Projets</a></li>
+          <li><a class="nav__lien" href="index.html#methode" data-i18n="nav.methode">Ma méthode</a></li>
+          <li><a class="nav__lien" href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__outils">
+        <div class="lang" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:lang.label">
+          <button class="lang__btn" type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <a class="btn btn--accent header__cta" href="index.html#contact" data-i18n="nav.cta">Travaillons ensemble !</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu" data-i18n-attr="aria-label:nav.ouvrir">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+            <path class="burger__ouvrir" d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path class="burger__fermer" d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="page-titre" aria-labelledby="titre-page">
+      <div class="container">
+        <h1 id="titre-page" data-i18n="p.titre">Études de cas</h1>
+        <p data-i18n="p.intro">Découvrez comment j'aborde des problématiques de data, de projets et de transformation digitale pour construire des solutions concrètes et exploitables.</p>
+      </div>
+    </section>
+
+    <section class="section section--etudes" aria-label="Liste des études de cas" data-i18n-attr="aria-label:p.liste">
+      <div class="container">
+
+        <div class="filtres" id="filtres" role="group" aria-label="Filtrer les études de cas par domaine" data-i18n-attr="aria-label:f.label">
+          <button class="filtre" type="button" data-filtre="tous" aria-pressed="true" data-i18n="f.tous">Tous</button>
+          <button class="filtre" type="button" data-filtre="data" aria-pressed="false">Data Analytics</button>
+          <button class="filtre" type="button" data-filtre="bi" aria-pressed="false">Business Intelligence</button>
+          <button class="filtre" type="button" data-filtre="pm" aria-pressed="false">Project Management</button>
+          <button class="filtre" type="button" data-filtre="dt" aria-pressed="false">Digital Transformation</button>
+          <button class="filtre" type="button" data-filtre="me" aria-pressed="false">Monitoring &amp; Evaluation</button>
+          <button class="filtre" type="button" data-filtre="ai" aria-pressed="false" data-i18n="f.ia">IA / ML</button>
+        </div>
+        <p class="sr-only" id="filtres-statut" role="status" aria-live="polite"></p>
+
+        <article class="etude" id="rram" data-categories="data me">
+          <figure class="etude__media">
+            <div class="cadre cadre--banniere"><img src="assets/images/project-rram.png" width="800" height="600" alt="Bannière du projet SSATP Pillar 4" data-i18n-attr="alt:alt.rram" loading="lazy"></div>
+          </figure>
+          <div class="etude__texte">
+            <ul class="tags"><li class="tag">Data Analytics</li><li class="tag">Monitoring &amp; Evaluation</li></ul>
+            <h2>RRAM / SSATP Pillar 4</h2>
+            <h3 class="etude__sous" data-i18n="s.contexte">Contexte</h3>
+            <p data-i18n="rram.ctx"></p>
+            <h3 class="etude__sous" data-i18n="s.contribution">Ma contribution</h3>
+            <p data-i18n="rram.contrib"></p>
+            <h3 class="etude__sous" data-i18n="s.livrables">Livrables</h3>
+            <ul class="etude__livrables">
+              <li data-i18n="rram.l1"></li><li data-i18n="rram.l2"></li><li data-i18n="rram.l3"></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="etude etude--inverse" id="leevlong" data-categories="ai dt">
+          <figure class="etude__media">
+            <div class="cadre"><img src="assets/images/project-leevlong.jpg" width="800" height="600" alt="Logo LeevLong" data-i18n-attr="alt:alt.leevlong" loading="lazy"></div>
+          </figure>
+          <div class="etude__texte">
+            <ul class="tags"><li class="tag">HealthTech</li><li class="tag" data-i18n="tag.ia">IA</li></ul>
+            <h2>LeevLong</h2>
+            <h3 class="etude__sous" data-i18n="s.contexte">Contexte</h3>
+            <p data-i18n="leev.ctx"></p>
+            <h3 class="etude__sous" data-i18n="s.contribution">Ma contribution</h3>
+            <p data-i18n="leev.contrib"></p>
+            <h3 class="etude__sous" data-i18n="s.livrables">Livrables</h3>
+            <ul class="etude__livrables">
+              <li data-i18n="leev.l1"></li><li data-i18n="leev.l2"></li><li data-i18n="leev.l3"></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="etude" id="bank-loan" data-categories="data bi ai">
+          <figure class="etude__media">
+            <div class="cadre cadre--banque"><img src="assets/images/project-bank-loan.png" width="800" height="600" alt="Tableau de bord Analyse des prêts bancaires" data-i18n-attr="alt:alt.bank" loading="lazy"></div>
+          </figure>
+          <div class="etude__texte">
+            <ul class="tags"><li class="tag">Business Intelligence</li><li class="tag" data-i18n="tag.risque">Analyse de risque</li></ul>
+            <h2>Bank Loan Analysis</h2>
+            <h3 class="etude__sous" data-i18n="s.contexte">Contexte</h3>
+            <p data-i18n="bank.ctx"></p>
+            <h3 class="etude__sous" data-i18n="s.contribution">Ma contribution</h3>
+            <p data-i18n="bank.contrib"></p>
+            <h3 class="etude__sous" data-i18n="s.livrables">Livrables</h3>
+            <ul class="etude__livrables">
+              <li data-i18n="bank.l1"></li><li data-i18n="bank.l2"></li><li data-i18n="bank.l3"></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="etude etude--inverse" id="u-nick-agro" data-categories="pm">
+          <figure class="etude__media">
+            <div class="cadre"><img src="assets/images/project-u-nick-agro.jpg" width="800" height="600" alt="Logo U-Nick Agro" data-i18n-attr="alt:alt.agro" loading="lazy"></div>
+          </figure>
+          <div class="etude__texte">
+            <ul class="tags"><li class="tag" data-i18n="tag.faisabilite">Étude de faisabilité</li><li class="tag" data-i18n="tag.business">Analyse métier</li></ul>
+            <h2>U-Nick Agro</h2>
+            <h3 class="etude__sous" data-i18n="s.contexte">Contexte</h3>
+            <p data-i18n="agro.ctx"></p>
+            <h3 class="etude__sous" data-i18n="s.contribution">Ma contribution</h3>
+            <p data-i18n="agro.contrib"></p>
+            <h3 class="etude__sous" data-i18n="s.livrables">Livrables</h3>
+            <ul class="etude__livrables">
+              <li data-i18n="agro.l1"></li><li data-i18n="agro.l2"></li><li data-i18n="agro.l3"></li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="titre-approche">
+      <div class="container">
+        <h2 class="section__titre" id="titre-approche" data-i18n="ap.titre">Des projets différents, une même approche</h2>
+        <div class="approche" data-reveal>
+          <article class="carte"><h3 data-i18n="ap.1.t">Data</h3><p data-i18n="ap.1.d">Collecte et structuration des informations brutes.</p></article>
+          <article class="carte"><h3 data-i18n="ap.2.t">Analyse</h3><p data-i18n="ap.2.d">Modélisation et extraction de valeur.</p></article>
+          <article class="carte"><h3 data-i18n="ap.3.t">Projets</h3><p data-i18n="ap.3.d">Pilotage rigoureux vers les objectifs.</p></article>
+          <article class="carte"><h3 data-i18n="ap.4.t">Solutions</h3><p data-i18n="ap.4.d">Déploiement d'outils concrets et mesurables.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" aria-labelledby="titre-cta">
+      <div class="container">
+        <h2 id="titre-cta" data-i18n="cta.titre">Vous avez une problématique similaire ?</h2>
+        <div class="btn-groupe btn-groupe--centre">
+          <a class="btn btn--accent" href="index.html#contact" data-i18n="hero.btn2">Travaillons ensemble</a>
+          <a class="btn btn--clair" href="index.html#contact" data-i18n="cta.btn2">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grille">
+      <div>
+        <p><strong>Nick TCHUENKAM</strong></p>
+        <p>© <span id="annee">2026</span> Nick TCHUENKAM. <span data-i18n="footer.droits">Tous droits réservés.</span></p>
+      </div>
+      <nav aria-label="Navigation du pied de page" data-i18n-attr="aria-label:footer.nav">
+        <ul>
+          <li><a href="index.html#apropos" data-i18n="nav.apropos">À propos</a></li>
+          <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="projets.html" data-i18n="nav.projets">Projets</a></li>
+          <li><a href="index.html#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/nick-tchuenkam-a3359920b" target="_blank" rel="noopener noreferrer" data-i18n="footer.linkedin">Profil LinkedIn</a></li>
+        <li><a href="https://github.com/nickmaxime" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">Profil GitHub</a></li>
+        <li><a href="mailto:nicktchuenkam@gmail.com" data-i18n="footer.email">Envoyer un email</a></li>
+        <li><a href="assets/docs/CV_Nick_TCHUENKAM.pdf" download data-i18n="footer.cv">Télécharger mon CV</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
